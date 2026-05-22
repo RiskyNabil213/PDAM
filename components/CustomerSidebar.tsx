@@ -40,7 +40,7 @@ const AdminSidebar = ({children}: AdminSidebarProps)=>{
         `}
       >
         <div className="p-4 text-lg font-bold border-b border-gray-700">
-          Admin Panel
+          Customer Panel
         </div>
 
         <nav className="p-4 space-y-2">

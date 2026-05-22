@@ -41,12 +41,12 @@ export const VerifyPaymentApi = async(status:string,idPayment?:number) =>{
               if (error instanceof AxiosError) {
                 return {
                     status: false,
-                    message: error.response?.data?.message || `Failed to handle Payment.`,
+                    message: error.response?.data?.message || `Failed to handle payment.`,
                 };
             }
             return {
                 status: false,
-                message: `Failed to handle Payment.`,
+                message: `Failed to handle payment.`,
             };
         }
 }
@@ -71,12 +71,12 @@ export const UploadPayment = async(billData: FormData) =>{
               if (error instanceof AxiosError) {
                 return {
                     status: false,
-                    message: error.response?.data?.message || `Failed to Payment.`,
+                    message: error.response?.data?.message || `Failed to upload payment.`,
                 };
             }
             return {
                 status: false,
-                message: `Failed to Payment.`,
+                message: `Failed to upload payment.`,
             };
         }
 }
